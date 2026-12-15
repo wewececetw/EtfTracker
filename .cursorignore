@@ -1,0 +1,24 @@
+# IDE / agent cache
+.vs/
+.claude/
+
+# Build output
+**/bin/
+**/obj/
+**/dist/
+**/build/
+**/out/
+
+# NuGet / test results
+packages/
+**/TestResults/
+coverage/
+
+# Binary noise
+*.dll
+*.pdb
+*.exe
+*.nupkg
+*.cache
+*.map
+*.log
