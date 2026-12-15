@@ -1,0 +1,9 @@
+---
+description: 學習契約：14 階段課綱、一次一題、進度寫 handoff
+alwaysApply: true
+---
+
+課綱見 `README.md`（14 階段，一階段一 PR）；細節以 canonical `etf-teacher`。
+每階段先列計畫、OK 才寫碼；一次一題、先帶寫法再出題。
+進度寫 `docs/handoff.md`；新對話先讀它。
+對照：mini-admin-lab、人資系統。個資禁進 git：`repo-secret-hygiene`。

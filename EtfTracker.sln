@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{97446C95-03C8-4152-B624-38433E7618A0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EtfTracker.Api", "src\EtfTracker.Api\EtfTracker.Api.csproj", "{6AA2BD61-6D8C-49D9-B86C-C51298BBAA4A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EtfTracker.Core", "src\EtfTracker.Core\EtfTracker.Core.csproj", "{540FBE81-7B1C-4AA8-BB24-5C75105B360B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EtfTracker.Infrastructure", "src\EtfTracker.Infrastructure\EtfTracker.Infrastructure.csproj", "{03590301-0181-4D58-AE6F-A00A5CFD884E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{7DF60512-3076-4526-AC45-B9E57E9D4EAD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EtfTracker.Tests", "tests\EtfTracker.Tests\EtfTracker.Tests.csproj", "{47493154-560F-4580-AF4B-19697B67E69C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6AA2BD61-6D8C-49D9-B86C-C51298BBAA4A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AA2BD61-6D8C-49D9-B86C-C51298BBAA4A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AA2BD61-6D8C-49D9-B86C-C51298BBAA4A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AA2BD61-6D8C-49D9-B86C-C51298BBAA4A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{540FBE81-7B1C-4AA8-BB24-5C75105B360B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{540FBE81-7B1C-4AA8-BB24-5C75105B360B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{540FBE81-7B1C-4AA8-BB24-5C75105B360B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{540FBE81-7B1C-4AA8-BB24-5C75105B360B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03590301-0181-4D58-AE6F-A00A5CFD884E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03590301-0181-4D58-AE6F-A00A5CFD884E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03590301-0181-4D58-AE6F-A00A5CFD884E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03590301-0181-4D58-AE6F-A00A5CFD884E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{47493154-560F-4580-AF4B-19697B67E69C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47493154-560F-4580-AF4B-19697B67E69C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47493154-560F-4580-AF4B-19697B67E69C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47493154-560F-4580-AF4B-19697B67E69C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6AA2BD61-6D8C-49D9-B86C-C51298BBAA4A} = {97446C95-03C8-4152-B624-38433E7618A0}
+		{540FBE81-7B1C-4AA8-BB24-5C75105B360B} = {97446C95-03C8-4152-B624-38433E7618A0}
+		{03590301-0181-4D58-AE6F-A00A5CFD884E} = {97446C95-03C8-4152-B624-38433E7618A0}
+		{47493154-560F-4580-AF4B-19697B67E69C} = {7DF60512-3076-4526-AC45-B9E57E9D4EAD}
+	EndGlobalSection
+EndGlobal
